@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gestión económica · Agustinas</title>
+<meta name="theme-color" content="#e2541a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  html,body{margin:0;height:100%;background:#fff;font-family:system-ui,sans-serif}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+  #carga{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#9a3412}
+  #carga img{width:96px;height:96px}
+</style>
+</head>
+<body>
+<div id="carga"><img src="icon-192.png" alt=""><span>Cargando…</span></div>
+<script>
+  // ⬇️ PEGA AQUÍ el enlace de tu app de Apps Script (el que termina en /exec)
+  const APP_URL = 'https://script.google.com/macros/s/AKfycbw_XVZQimZv7pXayiHKrMKOks4l19Y4gsthdNvGMWzy45VroxQgob-5vxKk6u3Q8DEF/exec';
+
+  const f = document.createElement('iframe');
+  f.src = APP_URL + (APP_URL.includes('?') ? '&' : '?') + 'site=1';
+  f.allow = 'clipboard-write; downloads';
+  f.onload = () => document.getElementById('carga').remove();
+  document.body.appendChild(f);
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

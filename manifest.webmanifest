@@ -1,0 +1,15 @@
+{
+  "name": "Gestión económica · Agustinas",
+  "short_name": "Agustinas",
+  "description": "Ingresos, gastos y bienes de la Congregación Agustinas Hermanas del Amparo",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e2541a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
